@@ -1,0 +1,25 @@
+{
+  "image_size": [
+    224,
+    224
+  ],
+  "num_classes": 12,
+  "model_preprocessing": "mobilenet_v2",
+  "class_names": [
+    "battery",
+    "biological",
+    "brown-glass",
+    "cardboard",
+    "clothes",
+    "green-glass",
+    "metal",
+    "paper",
+    "plastic",
+    "shoes",
+    "trash",
+    "white-glass"
+  ],
+  "best_model_path": "models\\mobilenetv2_garbage_best.keras",
+  "final_model_path": "models\\mobilenetv2_garbage_final.keras",
+  "fast_dev_run": false
+}
